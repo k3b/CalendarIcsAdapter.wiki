@@ -29,6 +29,10 @@ the event details before saving.
  
 ## Building
 
-The project should build as-is. Be aware that you need to use ant. The libraries contained 
-in this project are taken from the [ical4j project](http://ical4j.sf.net/).
+The project should build as-is using `ant clean release install` or `ant clean debug install`. 
 
+The libraries contained  in this project are taken from the [ical4j project](http://ical4j.sf.net/).
+
+The app should be available in the android opensource appstore [f-droid](https://f-droid.org/)
+
+If you find any issues look at the [CalendarIcsAdapter issue tracker](https://github.com/k3b/CalendarIcsAdapter/issues)
