@@ -17,7 +17,7 @@ If you want to open a calendar entry in your android calendar you can choose
 
 Selecting `Send Event to ...` allows you to send a calendar entry file via email, bluetooth`(*)` or any other installed android application that can handle it.
 
-`(*)` there is an android issue that blocks receiving `*.ics` files via bluetooth. If you rename the fileextension to `*.ics_` it will work with android bluetooth.
+`(*)` there is an [android issue that blocks receiving `*.ics` files via bluetooth](https://github.com/k3b/CalendarIcsAdapter/issues/2). If you rename the fileextension to `*.ics_` it will work with android bluetooth.
 
 Technically CalendarIcsAdapter intercepts the VIEW intent for 
 ics/vevent/text-calendar files and allows to add it to the android calendar.
