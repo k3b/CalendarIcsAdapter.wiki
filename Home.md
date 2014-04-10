@@ -1,9 +1,23 @@
 # CalendarIcsAdapter
 
 **CalendarIcsAdapter** is a small free and open source app for Android 2.1 and up
-that converts between android calendar events and ics-vevent-files.
-In other words you can invite and get invitations for calendar events via email 
-on your android device. 
+that converts between android calendar events and calendar entry files (*.ics).
+
+If you open a calendar entry ics file you can choose to add this event to your android calendar.
+
+This works with
+* get an email invitation with an attached calendar entry
+* download a calendar entry file from a webpage
+* receive a calendar entry via bluetooth(*)
+* open a calendar entry file in a filemanager
+
+If you want to open a calendar entry in your android calendar you can choose
+* view event with standard calendar viewer
+* Send Event to ...
+
+Selecting `Send Event to ...` allows you to send a calendar entry file via email, bluetooth(*) or any other installed android application that can handle it.
+
+(*) there is an android issue that blocks receiving *.ics files via bluetooth. If you rename the fileextension to *.ics_ it will work with android bluetooth.
 
 Technically CalendarIcsAdapter intercepts the VIEW intent for 
 ics/vevent/text-calendar files and allows to add it to the android calendar.
