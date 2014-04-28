@@ -3,10 +3,10 @@
 **CalendarIcsAdapter** is a small free and open source app for Android 2.1 and up
 that converts between 
 android calendar events and 
-[calendar entry files (`*.ics` or `*.ical`)](https://en.wikipedia.org/wiki/ICalendar).
+[calendar entry files](https://en.wikipedia.org/wiki/ICalendar) (`*.ics` or `*.ical`).
 
 Use a filemanager (i.e. [[org.openintents.filemanager|https://f-droid.org/wiki/page/org.openintents.filemanager]]), emailclient (i.e. [[k9 mail|https://f-droid.org/wiki/page/com.fsck.k9]]) or bluetooth to import or export
-android calendar entries via *.ics or *.ical files or attachments of type text/calendar.
+android calendar entries files or attachments.
 
 The android.calendar.ics.adapter has no gui of its own. Instead it hooks into the android system.
 * If you open an event from the android calendar you can choose between `view event` and `send event to ...`.
@@ -43,7 +43,7 @@ the event details before saving.
 There are 3 branches in the git repository at https://github.com/k3b/CalendarIcsAdapter.git
 * **master** ics-import only that requires no additional permisions based on [[org.dgtale.icsimport]]
 * **development** current development version for eclipse that include local lib/*.jars and is not suitable for fdroid-builds
-* **release-fdroid** official fdroid build version with gradle-build and not local lib/*.jars.
+* **release-fdroid** official fdroid build version with gradle-build and no local lib/*.jars.
   * official fdroid releases are tagged with v*.*.* (for example v1.5.4)
 
 The project should build as-is using 
