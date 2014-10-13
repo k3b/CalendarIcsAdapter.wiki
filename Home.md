@@ -50,7 +50,7 @@ The project should build as-is using
 * ant
   * `ant clean release install` or 
   * `ant clean debug install` or 
-* using Gradle-1.11 and android-buildtoos-19.0.3
+* using Gradle-1.12 and android-buildtoos-19.1
   * `gradle clean installRelease`
   * `gradle clean installDebug`
 
