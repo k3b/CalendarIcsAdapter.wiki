@@ -1,0 +1,14 @@
+### [V1.5.6](https://github.com/k3b/CalendarIcsAdapter/milestones/V1.5.6)
+* [#6 bugfix export: recurring event-wrong email-subject](https://github.com/k3b/CalendarIcsAdapter/issues/6) 
+* [#13 Add timezone support](https://github.com/k3b/CalendarIcsAdapter/issues/13)
+* [#11 Support for ical4j RDate and exDate format](https://github.com/k3b/CalendarIcsAdapter/issues/11)
+* [#9 Add Support to import/export alarm-reminders](https://github.com/k3b/CalendarIcsAdapter/issues/9)
+* [#14 Compress bin using proguard](https://github.com/k3b/CalendarIcsAdapter/issues/14)
+
+### [v1.5.5](https://github.com/k3b/CalendarIcsAdapter/milestones/V1.5.5)
+* [#5 Seperate android2 api from android4 api](https://github.com/k3b/CalendarIcsAdapter/issues/5)
+
+### [V1.5.4](https://github.com/k3b/CalendarIcsAdapter/milestones/V1.5.4)
+* [#1 bugfix ics import from file should not show the ics export dialog](https://github.com/k3b/CalendarIcsAdapter/issues/1)
+* [#4 create gradle build to better support f-droid](https://github.com/k3b/CalendarIcsAdapter/issues/4)
+
