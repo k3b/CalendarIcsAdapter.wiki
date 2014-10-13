@@ -8,7 +8,7 @@
 ### [v1.5.5](https://github.com/k3b/CalendarIcsAdapter/milestones/V1.5.5)
 * [#5 Seperate android2 api from android4 api](https://github.com/k3b/CalendarIcsAdapter/issues/5)
 
-### [V1.5.4](https://github.com/k3b/CalendarIcsAdapter/milestones/V1.5.4)
+### [V1.5.4](https://github.com/k3b/CalendarIcsAdapter/milestones/1.5.4)
 * [#1 bugfix ics import from file should not show the ics export dialog](https://github.com/k3b/CalendarIcsAdapter/issues/1)
 * [#4 create gradle build to better support f-droid](https://github.com/k3b/CalendarIcsAdapter/issues/4)
 
