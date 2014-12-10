@@ -1,3 +1,8 @@
+### (not released yet) [V1.5.7](https://github.com/k3b/CalendarIcsAdapter/issues?q=milestone%3AV1.5.6.13-141016)
+* bugfixes
+ * [#15 app freeze when importing icsfiles with several events](https://github.com/k3b/CalendarIcsAdapter/issues/15) 
+* imporvements
+
 ### [V1.5.6](https://github.com/k3b/CalendarIcsAdapter/issues?q=milestone%3AV1.5.6.13-141016)
 * bugfixes
  * [#6 export: recurring event-wrong email-subject](https://github.com/k3b/CalendarIcsAdapter/issues/6) 
