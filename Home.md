@@ -1,11 +1,15 @@
 # CalendarIcsAdapter ( android.calendar.ics.adapter )
 
-| Status | |
-| Current FDroid Release | [![GitHub release](https://img.shields.io/github/release/k3b/CalendarIcsAdapter.svg?maxAge=2592000)](https://github.com/k3b/CalendarIcsAdapter/wiki/History) |
-| Available on FDroid | https://f-droid.org/wiki/page/Calendar_ICS_adapter |
-| Sourcecode | https://github.com/k3b/CalendarIcsAdapter/ |
-| Last FDroid build  | [![Build Status](https://travis-ci.org/k3b/CalendarIcsAdapter.svg?branch=release-fdroid)](https://travis-ci.org/k3b/CalendarIcsAdapter)  |
-| Last Development build  | [![Build Status](https://travis-ci.org/k3b/CalendarIcsAdapter.svg?branch=development)](https://travis-ci.org/k3b/CalendarIcsAdapter) |
+* Current FDroid Release 
+  * [![GitHub release](https://img.shields.io/github/release/k3b/CalendarIcsAdapter.svg?maxAge=2592000)](https://github.com/k3b/CalendarIcsAdapter/wiki/History)
+* Available on FDroid 
+  * https://f-droid.org/wiki/page/Calendar_ICS_adapter
+* Sourcecode 
+  * https://github.com/k3b/CalendarIcsAdapter/
+* Last FDroid build 
+  * [![Build Status](https://travis-ci.org/k3b/CalendarIcsAdapter.svg?branch=release-fdroid)](https://travis-ci.org/k3b/CalendarIcsAdapter)
+* Last Development build 
+  * [![Build Status](https://travis-ci.org/k3b/CalendarIcsAdapter.svg?branch=development)](https://travis-ci.org/k3b/CalendarIcsAdapter)
 
 **CalendarIcsAdapter** is a small free and open source app for Android 2.1 and up
 that converts between 
