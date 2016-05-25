@@ -1,3 +1,7 @@
+### Next version not released yet
+* [#18 Support more different mimetypes](https://github.com/k3b/CalendarIcsAdapter/issues/18)
+* Improved operabitlity with MSOutlook and Android through updated used library 
+
 ### [V1.5.7](https://github.com/k3b/CalendarIcsAdapter/milestones/V1.5.7.14-141215)
 * bugfixes
  * [#15 app freeze when importing icsfiles with several events](https://github.com/k3b/CalendarIcsAdapter/issues/15) 
