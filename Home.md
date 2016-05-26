@@ -1,4 +1,19 @@
+# This software is deprecated and only usefull if you are using android 2.x
+
+Please use https://github.com/danielegobbetti/ICSImport instead.
+
+Reason:
+
+The import code (or "Open with Calendar") of k3b/CalendarIcsAdapter is functional equivalent to the code
+from danielegobbetti/ICSImport (because it was originally based on his code)
+
+The Export code of this module ("Send Calendar Event To") is not callable from google-stock-calendar-app any more.
+Instead google-stock-calendar-app has its own implementation of "Send Calendar Event To".
+
+Version V1.5.8.160526 is the last version maintained by me
+
 # CalendarIcsAdapter ( android.calendar.ics.adapter )
+
 
 * Current FDroid Release 
   * [![GitHub release](https://img.shields.io/github/release/k3b/CalendarIcsAdapter.svg?maxAge=2592000)](https://github.com/k3b/CalendarIcsAdapter/wiki/History)
